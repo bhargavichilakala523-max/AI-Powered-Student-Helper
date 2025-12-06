@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Student Helper</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI-Powered Student Helper</h1>
+            <button id="theme-toggle">🌙</button>
+        </header>
+        <div class="main-content">
+            <div class="sidebar">
+                <div class="sidebar-item active" data-action="explain">📖 Explain Code</div>
+                <div class="sidebar-item" data-action="convert">🔄 Convert Code</div>
+                <div class="sidebar-item" data-action="fix">🐛 Fix Errors</div>
+                <div class="sidebar-item" data-action="optimize">⚡ Optimize</div>
+            </div>
+            <div class="panels">
+                <div class="panel input-panel">
+                    <h2>Input Code</h2>
+                    <select id="language-select" class="hidden">
+                        <option value="python">Python</option>
+                        <option value="c">C</option>
+                        <option value="java">Java</option>
+                        <option value="javascript">JavaScript</option>
+                    </select>
+                    <textarea id="code-input" placeholder="Paste your code here..."></textarea>
+                    <div class="buttons">
+                        <button id="process-btn">Process with AI</button>
+                        <button id="clear-btn">Clear</button>
+                    </div>
+                </div>
+                <div class="panel output-panel">
+                    <h2>AI Output</h2>
+                    <div id="output" class="output-box"></div>
+                    <button id="copy-btn">Copy Output</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
